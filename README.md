@@ -35,7 +35,7 @@ The app is a standard Android TV APK. Pick the easiest method:
 
 ### Option A — Downloader (AFTVnews)
 1. Install **Downloader** from the Play Store (Android TV / Google TV) or Amazon Appstore (Fire TV).
-2. Open Downloader and enter the APK link from the latest release below.
+2. Open Downloader and enter code **6654971** (or the APK link from the latest release below).
 3. Tap **Go** to download, then **Install** (allow "Install unknown apps" for Downloader if asked).
 
 ### Option B — Send Files to TV
@@ -63,6 +63,9 @@ Or send directly via PayPal: [paypal.me/ToanNguyen189](https://www.paypal.me/Toa
 Your support keeps the app free and funds more questions and subjects.
 
 ## Changelog
+
+### v1.4.1 (19 Nov 2026)
+- Support dialog now shows a website QR + link (toannguyeninoz.pp.ua) next to Buy Me a Coffee
 
 ### v1.4.0 (9 Nov 2026)
 - Live question generation expands from Years 7-9 Maths to **every subject and every year level**: 204 generator functions in total (Maths all levels incl. Methods & Specialist, Science, English, HASS, Technology, Chemistry, Biology) — fresh questions in both practice rounds and Find My Gaps
